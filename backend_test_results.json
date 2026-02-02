@@ -1,0 +1,52 @@
+{
+  "summary": {
+    "total_tests": 7,
+    "passed_tests": 7,
+    "success_rate": "100.0%",
+    "timestamp": "2026-02-02T02:02:58.682555"
+  },
+  "test_results": [
+    {
+      "test": "API Root",
+      "success": true,
+      "details": "Status: 200, Message: Hafizrecipe API - Indonesian Spice Export",
+      "timestamp": "2026-02-02T02:02:58.229885"
+    },
+    {
+      "test": "GET Products",
+      "success": true,
+      "details": "Status: 200, Found all 5 expected products: ['ginger', 'turmeric', 'galangal', 'black-pepper', 'coriander']",
+      "timestamp": "2026-02-02T02:02:58.273333"
+    },
+    {
+      "test": "GET Product ginger",
+      "success": true,
+      "details": "Status: 200, Product ginger has all required fields",
+      "timestamp": "2026-02-02T02:02:58.353876"
+    },
+    {
+      "test": "GET Product turmeric",
+      "success": true,
+      "details": "Status: 200, Product turmeric has all required fields",
+      "timestamp": "2026-02-02T02:02:58.395345"
+    },
+    {
+      "test": "Newsletter Subscription",
+      "success": true,
+      "details": "Status: 200, Successfully subscribed test_020258@example.com",
+      "timestamp": "2026-02-02T02:02:58.541986"
+    },
+    {
+      "test": "Product Inquiry",
+      "success": true,
+      "details": "Status: 200, Inquiry created with ID: 459fe300-78a2-4f7e-a04d-99648a67a10a",
+      "timestamp": "2026-02-02T02:02:58.615758"
+    },
+    {
+      "test": "Contact Form",
+      "success": true,
+      "details": "Status: 200, Contact message created with ID: 78b197c0-ddf0-4f6a-875f-aba34ad1bd7b",
+      "timestamp": "2026-02-02T02:02:58.681648"
+    }
+  ]
+}
