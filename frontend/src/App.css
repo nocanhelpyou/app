@@ -1,34 +1,166 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Hafizrecipe Corporate Website Styles */
+
+/* Hero section overlay */
+.hero-overlay {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3), transparent);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
+/* Product card hover effects */
+.product-card {
+    transition: all 0.5s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgb(0 0 0 / 0.1);
+}
+
+.product-card img {
+    transition: transform 0.7s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Navigation styles */
+.nav-glass {
+    transition: all 0.3s ease;
+}
+
+.nav-glass.scrolled {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Button hover effects */
+.btn-primary {
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+/* Section transitions */
+.section-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.section-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Specs table styling */
+.specs-table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.specs-table th,
+.specs-table td {
+    border-bottom: 1px solid hsl(var(--border));
+}
+
+.specs-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Footer styling */
+.footer-dark {
+    background: hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
+}
+
+/* Language switcher */
+.lang-switch {
+    transition: all 0.2s ease;
+}
+
+.lang-switch:hover {
+    opacity: 0.8;
+}
+
+.lang-switch.active {
+    font-weight: 600;
+    border-bottom: 2px solid currentColor;
+}
+
+/* Form input focus states */
+.form-input:focus {
+    border-color: hsl(var(--primary));
+    box-shadow: 0 0 0 3px hsl(var(--primary) / 0.1);
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+    .hero-text {
+        font-size: 2.5rem;
+    }
+    
+    .section-padding {
+        padding: 3rem 1.5rem;
     }
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
+/* Bento grid for products */
+.bento-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 768px) {
+    .bento-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .bento-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.bento-hero {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+/* WhatsApp button */
+.whatsapp-btn {
+    background: #25D366;
     color: white;
+    transition: all 0.3s ease;
 }
 
-.App-link {
-    color: #61dafb;
+.whatsapp-btn:hover {
+    background: #128C7E;
+    transform: scale(1.02);
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
+/* Image loading placeholder */
+.img-placeholder {
+    background: linear-gradient(90deg, hsl(var(--muted)) 0%, hsl(var(--accent)) 50%, hsl(var(--muted)) 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
     }
-    to {
-        transform: rotate(360deg);
+    100% {
+        background-position: 200% 0;
     }
 }
